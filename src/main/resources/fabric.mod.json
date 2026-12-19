@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "pearlitems",
+  "version": "${version}",
+  "name": "Pearl Items",
+  "description": "Throwing an ender pearl no longer teleports you. Instead, all items in your inventory fly one after another to the spot where the pearl landed.",
+  "authors": ["Pearl Items"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.pearlitems.PearlItemsMod"] },
+  "mixins": ["pearlitems.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
